@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Relay Controller - Mock ESP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1>Relay Controller</h1>
+        <div class="subtitle">ESP-01 Web UI Preview</div>
+      </div>
+      <div class="mock-badge">MOCK ESP</div>
+    </div>
+
+    <div class="master">
+      <button class="on" onclick="setAll(1)">ALL ON</button>
+      <button class="off" onclick="setAll(0)">ALL OFF</button>
+    </div>
+
+    <div class="info">
+      <span id="connection">Mock ESP: connected</span>
+      <span id="summary">0 / 9 ON</span>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <div class="footer">
+      Desktop preview — no Arduino or ESP-01 required
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

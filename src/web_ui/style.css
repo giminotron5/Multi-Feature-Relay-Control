@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  background: #101114;
+  color: #eee;
+  font-family: Arial, sans-serif
+}
+
+.wrap {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px
+}
+
+h1 {
+  text-align: left;
+  font-size: 25px;
+  margin: 0
+}
+
+.subtitle {
+  font-size: 12px;
+  opacity: .5;
+  margin-top: 4px
+}
+
+.mock-badge {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: #252932;
+  color: #8fc7ff;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .5px;
+  white-space: nowrap
+}
+
+.master {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer
+}
+
+button:active {
+  transform: scale(.98)
+}
+
+.on {
+  background: #20c878;
+  color: #08130d
+}
+
+.off {
+  background: #e44;
+  color: white
+}
+
+.master button {
+  flex: 1
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 2px 12px;
+  font-size: 12px;
+  opacity: .65
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px
+}
+
+.relay {
+  padding: 18px;
+  border-radius: 15px;
+  background: #1b1d22;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .3);
+  transition: .15s
+}
+
+.relay.active {
+  box-shadow: 0 0 0 1px rgba(32, 200, 120, .75), 0 5px 18px rgba(0, 0, 0, .35)
+}
+
+.relay h2 {
+  margin: 0 0 10px;
+  font-size: 19px
+}
+
+.state {
+  font-size: 13px;
+  opacity: .8;
+  margin-bottom: 12px
+}
+
+.relay button {
+  width: 100%
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  opacity: .5
+}
+
+@media(max-width:430px) {
+  .grid {
+    grid-template-columns: 1fr
+  }
+}
